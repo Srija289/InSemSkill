@@ -1,0 +1,81 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  background-color: #1e1e2f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.tagline {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* Main Layout */
+.movie-container {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+  background-color: white;
+}
+
+/* Poster */
+.poster img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 8px;
+}
+
+/* Details Section */
+.details h2 {
+  margin-bottom: 10px;
+  color: #1e1e2f;
+}
+
+.details h3 {
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+.cast-list {
+  list-style-type: square;
+  margin-left: 20px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #1e1e2f;
+  color: white;
+  margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .movie-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cast-list {
+    text-align: left;
+    display: inline-block;
+  }
+}
